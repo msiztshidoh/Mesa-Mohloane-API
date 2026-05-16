@@ -1,0 +1,6 @@
+@_2230673Mesa_Mohloane_API_HostAddress = http://localhost:5018
+
+GET {{_2230673Mesa_Mohloane_API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
